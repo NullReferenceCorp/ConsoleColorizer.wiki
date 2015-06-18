@@ -1,5 +1,3 @@
-<?xml version="1.0" encoding="UTF-16"?>
-
 #NRC.ConsoleColorizer
 
 ##ConsoleColorizer.ColoredConsole
