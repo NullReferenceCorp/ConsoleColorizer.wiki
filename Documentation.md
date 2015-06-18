@@ -8,7 +8,7 @@ A drop-in static replacement for `System.Console`'s write methods.
 
 You can use via 
 
-````
+````csharp
 ColoredConsole.Write()
 ````
 
@@ -16,7 +16,7 @@ or
 
 ***Example:***
 
-````
+````csharp
 using Console=NRC.ConsoleColorizer.ColoredConsole;
 ````
 
@@ -33,7 +33,7 @@ Sets console color configuration and executions an action.
 #####Example
 
 ***Example:***
-````
+````csharp
 ColoredConsoleWrapper.Write(new ConsoleColorArgument(ConsoleColor.Blue), () => Console.WriteLine("hi in blue"));
 ColoredConsoleWrapper.Write(new ConsoleColorArgument(ConsoleColor.Blue, ConsoleColor.DarkGreen), () => Console.WriteLine("hi in blue on GREEN!"));
 ````
@@ -51,7 +51,7 @@ Sets console color configuration and executions an action asynchronously.
 
 ***Example:***
 
-````
+````csharp
 async () => await ColoredConsoleWrapper.WriteAsync(
     new ConsoleColorArgument(ConsoleColor.Blue, ConsoleColor.DarkGreen),
     async () =>
@@ -87,7 +87,7 @@ Sets console color configuration and executions an action.
 
 ***Example:***
 
-````
+````csharp
 ColoredConsoleWrapper.Write(new ConsoleColorArgument(ConsoleColor.Blue), () => Console.WriteLine("hi in blue"));
 ColoredConsoleWrapper.Write(new ConsoleColorArgument(ConsoleColor.Blue, ConsoleColor.DarkGreen), () => Console.WriteLine("hi in blue on GREEN!"));
 ````
@@ -105,7 +105,7 @@ Sets console color configuration and executions an action asynchronously.
 
 ***Example:***
 
-````
+````csharp
 async () => await ColoredConsoleWrapper.WriteAsync(
     new ConsoleColorArgument(ConsoleColor.Blue, ConsoleColor.DarkGreen),
     async () =>
@@ -156,7 +156,7 @@ that can be located in any argument position.
 ***Example:***
 This sample shows how to use the `NRC.ConsoleColorizer.DynamicConsoleColorizer`
 
-````
+````csharp
 var console = new DynamicConsoleColorizer();
 dynamicConsole.WriteLine("Hey there, I am the default.");
 dynamicConsole.WriteLine(new ConsoleColorArgument(ConsoleColor.Blue), "HI BLUE");
