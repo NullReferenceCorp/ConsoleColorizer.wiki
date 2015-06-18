@@ -1,1 +1,1 @@
-Welcome to the ConsoleColorizer wiki!
+See documentation at [Documentation page](https://github.com/NullReferenceCorp/ConsoleColorizer/wiki/Documentation).
